@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TCS & Infosys Careers | Premium</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+/* 6️⃣ Premium Preloader CSS */
+#preloader{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+.loader{
+    width:60px;
+    height:60px;
+    border:6px solid #222;
+    border-top:6px solid #00c6ff;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+@keyframes spin{
+    100%{transform:rotate(360deg);}
+}
+
+/* 5️⃣ Background Animated Gradient */
+body{
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1e3c72);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color:#fff;
+    transition: 0.5s;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* 1️⃣ Premium Glass Navbar + Scroll Effect */
+.navbar{
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+}
+.navbar.scrolled{
+    background: rgba(0,0,0,0.9) !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.light-mode{ background: #f8f9fa !important; color: #000 !important; }
+.light-mode .card { background: rgba(0,0,0,0.05); color: #000; border: 1px solid #ddd; }
+.light-mode .navbar { background: rgba(255,255,255,0.8); }
+.light-mode .nav-link, .light-mode .navbar-brand { color: #000 !important; }
+.light-mode .navbar-toggler { background-color: rgba(0,0,0,0.1); }
+
+/* 2️⃣ Cinematic Hero Section with Parallax */
+.hero{
+    min-height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+    background-size:cover;
+    background-position:center;
+    background-attachment: fixed;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding: 100px 20px;
+}
+.hero h1{ font-size:3.5rem; font-weight:700; animation: fadeDown 1.5s ease; }
+
+/* 3️⃣ Premium Glow Buttons */
+.btn-custom{
+    background: linear-gradient(45deg,#00f2fe,#4facfe);
+    box-shadow: 0 0 20px rgba(79,172,254,0.6);
+    border:none;
+    padding:12px 30px;
+    font-weight:600;
+    border-radius:30px;
+    transition:0.4s;
+    color: white;
+}
+.btn-custom:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgba(79,172,254,1);
+    color: white;
+}
+
+/* 4️⃣ Card Hover Animation Upgrade */
+.card{
+    background: rgba(255,255,255,0.1);
+    border:none;
+    border-radius:15px;
+    color:#fff;
+    backdrop-filter: blur(8px);
+    transition:0.4s;
+    height: 100%; /* For equal height cards */
+}
+.card:hover{
+    transform: translateY(-15px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(0,198,255,0.8);
+}
+
+section{ padding:80px 0; }
+
+/* 7️⃣ Premium Footer */
+footer{
+    background: linear-gradient(45deg,#000,#111);
+    padding:30px;
+    text-align:center;
+    font-weight:500;
+    letter-spacing:1px;
+}
+
+@keyframes fadeDown{
+    from{opacity:0; transform:translateY(-40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* Responsive Adjustments */
+@media(max-width:992px) {
+    .navbar-collapse {
+        background: rgba(0,0,0,0.9);
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+}
+
+@media(max-width:768px){ 
+    .hero h1{ font-size:2.2rem; }
+    .hero { background-attachment: scroll; } /* Better performance on mobile */
+    section { padding: 50px 0; }
+}
+
+@media(max-width:480px){
+    .navbar-brand { font-size: 1.2rem; }
+    .btn-custom { width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<div id="preloader">
+  <div class="loader"></div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">TCS | Infosys</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto align-items-center">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+<li class="nav-item">
+    <button class="btn btn-outline-light ms-lg-3 btn-sm mt-2 mt-lg-0" onclick="toggleTheme()">Mode</button>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<h1 data-aos="fade-down">Build Your Career With TCS & Infosys</h1>
+<p class="lead">Join India's Top IT Companies and Shape Your Future</p>
+<button class="btn btn-custom mt-3" onclick="showAlert()">Apply Now</button>
+</div>
+</section>
+
+<div class="container text-center my-5" data-aos="fade-up">
+    <div class="row g-4 align-items-center justify-content-center">
+        <div class="col-6 col-md-3">
+            <img src="data:image/jpeg;base64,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" alt="TCS" class="img-fluid bg-white p-3 rounded shadow" style="max-height: 80px;">
+        </div>
+        <div class="col-6 col-md-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg" alt="Infosys" class="img-fluid bg-white p-3 rounded shadow" style="max-height: 80px;">
+        </div>
+    </div>
+</div>
+
+<section class="text-center py-5">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4" data-aos="counter-up">
+<h2 id="count1" class="fw-bold">0</h2>
+<p>Global Clients</p>
+</div>
+<div class="col-md-4" data-aos="counter-up">
+<h2 id="count2" class="fw-bold">0</h2>
+<p>Employees</p>
+</div>
+<div class="col-md-4" data-aos="counter-up">
+<h2 id="count3" class="fw-bold">0</h2>
+<p>Countries</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="container">
+<h2 class="text-center mb-5" data-aos="fade-up">About Companies</h2>
+<div class="row g-4">
+<div class="col-md-6">
+    <div class="card p-4" data-aos="zoom-in">
+        <h4>TCS</h4>
+        <p>Tata Consultancy Services (TCS) is a global leader in IT services and consulting with a focus on innovation and sustainable growth.</p>
+    </div>
+</div>
+<div class="col-md-6">
+    <div class="card p-4" data-aos="zoom-in" data-aos-delay="200">
+        <h4>Infosys</h4>
+        <p>Infosys is a multinational IT company providing next-generation digital services, business consulting, and outsourcing solutions.</p>
+    </div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="text-center mb-5" data-aos="fade-up">Our Services</h2>
+<div class="row g-4">
+<div class="col-md-4">
+<div class="card p-4 text-center" data-aos="flip-left">
+<h5>Software Development</h5>
+<p>Custom software solutions designed for global scale and efficiency.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-4 text-center" data-aos="flip-left" data-aos-delay="200">
+<h5>Cloud Solutions</h5>
+<p>Secure, scalable, and future-ready cloud infrastructure services.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-4 text-center" data-aos="flip-left" data-aos-delay="400">
+<h5>AI & Data Analytics</h5>
+<p>Harnessing the power of advanced analytics and intelligent AI systems.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container text-center">
+<div class="card p-4 p-md-5" data-aos="zoom-in">
+<h2>Contact Us</h2>
+<p class="mb-0">Email: careers@tcsinfosys.com</p>
+<p>Stay connected with our global talent team.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 TCS & Infosys Careers Page | Designed by Jayesh</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Initialize AOS
+AOS.init({ duration: 1000, once: true });
+
+// Preloader JS
+window.addEventListener("load", function(){
+    setTimeout(function() {
+        document.getElementById("preloader").style.display="none";
+    }, 500);
+});
+
+// Navbar Scroll Effect
+window.addEventListener("scroll", function(){
+    let nav = document.querySelector(".navbar");
+    nav.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+function showAlert(){
+    alert("Application Form Coming Soon!");
+}
+
+function toggleTheme(){
+    document.body.classList.toggle("light-mode");
+}
+
+function counter(id, start, end, duration){
+    let obj = document.getElementById(id);
+    let range = end - start;
+    let current = start;
+    let increment = end > 600 ? Math.ceil(range / 100) : 1; 
+    let stepTime = Math.abs(Math.floor(duration / (range / increment)));
+    
+    let timer = setInterval(function(){
+        current += increment;
+        if(current >= end){
+            obj.textContent = end.toLocaleString() + "+";
+            clearInterval(timer);
+        } else {
+            obj.textContent = current.toLocaleString();
+        }
+    }, stepTime);
+}
+
+window.onload = function() {
+    counter("count1", 0, 1200, 2000);
+    counter("count2", 0, 600000, 2000);
+    counter("count3", 0, 50, 2000);
+};
+</script>
+
+</body>
+</html>
